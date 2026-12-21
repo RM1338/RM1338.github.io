@@ -2,3 +2,7 @@ node_modules/
 dist/
 .astro/
 notes/
+
+# Motion AI kit (local agent tooling)
+.claude/
+.mcp.json
